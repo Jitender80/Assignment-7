@@ -1,0 +1,611 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0F0F0F;
+  color: white;
+}
+
+section {
+  max-width: 2000px;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  /* use consistent lowercase class names: section.view1 (section element with class) */
+}
+main section.view1 {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.view1 .top {
+  width: 100%;
+}
+main section.view1 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view1 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 2rem 2rem;
+  background-color: #1E1E1E;
+  border-radius: 0.7rem;
+}
+main section.view1 .bottom span {
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+main section.view1 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  /* fixed: use clamp for a responsive min/ideal/max */
+}
+main section.view1 .bottom .text h1 {
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 2rem;
+  line-height: 2.5rem;
+}
+main section.view1 .bottom .text p {
+  font-size: 1.2rem;
+  opacity: 0.5;
+}
+main section.view1 .bottom .text .box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+main section.view1 .bottom .text .box i {
+  background-color: rgba(255, 255, 255, 0.201);
+  padding: 1rem;
+  border-radius: 50%;
+}
+main section.view1 .bottom .text .box p {
+  font-size: 1rem;
+}
+main section.view2 {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view2 .top, main section.view2 .bottom {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  padding: 1rem;
+}
+main section.view2 .top .element, main section.view2 .bottom .element {
+  font-weight: 400;
+  text-align: center;
+}
+main section.view2 .top .element span, main section.view2 .bottom .element span {
+  font-size: 1rem;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+main section.view2 .top .element h1, main section.view2 .bottom .element h1 {
+  font-weight: 400;
+  font-size: 3rem;
+}
+main section.view3 {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.view3 .top {
+  width: 100%;
+}
+main section.view3 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view3 .bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  background-color: #1E1E1E;
+  border-radius: 0.7rem;
+  padding: 2rem 2rem;
+}
+main section.view3 .bottom span {
+  font-weight: 400;
+}
+main section.view3 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main section.view3 .bottom .text h1 {
+  font-weight: 400;
+  text-transform: uppercase;
+}
+main section.view3 .bottom .text .box p {
+  opacity: 0.5;
+  line-height: 1.3rem;
+}
+main section.view4 {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.view4 .top {
+  width: 100%;
+}
+main section.view4 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view4 .bottom {
+  width: 100%;
+  background-color: #1E1E1E;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 2rem 2rem;
+  border-radius: 0.7rem;
+}
+main section.view4 .bottom span {
+  text-transform: uppercase;
+}
+main section.view4 .bottom .text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+main section.view4 .bottom .text h1 {
+  text-transform: uppercase;
+  font-weight: 400;
+}
+main section.view4 .bottom .text p {
+  width: 80%;
+  opacity: 0.5;
+}
+main section.view5 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem 2rem;
+}
+main section.view5 span {
+  font-size: 2rem;
+}
+main section.view5 .box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+main section.view6 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1rem;
+  gap: 1rem;
+}
+main section.view6 .cards1 {
+  width: 100%;
+  background-image: url(https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbd7d003dfb6a1bdecb_team-01.webp);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 2rem;
+}
+main section.view6 .cards1 .icon, main section.view6 .cards1 .bottom {
+  background: rgba(70, 68, 68, 0.384);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.096);
+  border-radius: 1rem;
+  padding: 0.5rem;
+}
+main section.view6 .cards1 .top {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+}
+main section.view6 .cards1 .top .icon {
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  font-size: 1.5rem;
+}
+main section.view6 .cards1 .bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view6 .cards1 .bottom p {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+main section.view6 .cards2 {
+  width: 100%;
+  background-image: url(https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbd2e12fa747e999689_team-02.webp);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 2rem;
+}
+main section.view6 .cards2 .icon, main section.view6 .cards2 .bottom {
+  background: rgba(70, 68, 68, 0.384);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.096);
+  border-radius: 1rem;
+  padding: 0.5rem;
+}
+main section.view6 .cards2 .top {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+}
+main section.view6 .cards2 .top .icon {
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  font-size: 1.5rem;
+}
+main section.view6 .cards2 .bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view6 .cards2 .bottom p {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+main section.view6 .cards3 {
+  width: 100%;
+  background-image: url(https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d2ccbdc1f945f817bf4fd7_team-03.webp);
+  background-size: cover;
+  aspect-ratio: 1/1;
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  justify-content: space-between;
+  padding: 2rem;
+}
+main section.view6 .cards3 .icon, main section.view6 .cards3 .bottom {
+  background: rgba(70, 68, 68, 0.384);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.096);
+  border-radius: 1rem;
+  padding: 0.5rem;
+}
+main section.view6 .cards3 .top {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+}
+main section.view6 .cards3 .top .icon {
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 50%;
+  font-size: 1.5rem;
+}
+main section.view6 .cards3 .bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+main section.view6 .cards3 .bottom p {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+main section.view7 {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view7 .top {
+  width: 100%;
+}
+main section.view7 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+}
+main section.view7 .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #1E1E1E;
+  border-radius: 0.7rem;
+}
+main section.view7 .bottom span {
+  text-transform: uppercase;
+}
+main section.view7 .bottom .text {
+  width: 100%;
+}
+main section.view7 .bottom .text h1 {
+  text-transform: uppercase;
+  font-weight: 400;
+}
+main section.view7 .bottom .text .box {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 4rem;
+}
+main section.view7 .bottom .text .box i {
+  background-color: rgba(70, 65, 65, 0.3215686275);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  padding: 1rem;
+  border-radius: 50%;
+}
+main section.view7 .bottom .text .box p {
+  text-transform: uppercase;
+}
+main section.view8 {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  width: 100%;
+  padding: 1rem;
+  color: black;
+}
+main section.view8 .box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #CEBD63;
+  padding: 2rem;
+  border-radius: 0.7rem;
+}
+main section.view8 .box span {
+  text-transform: uppercase;
+}
+main section.view8 .box .text {
+  gap: 2rem;
+}
+main section.view8 .box .text h1 {
+  font-weight: 400;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+}
+main section.view8 .box .text .bottom {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #161616;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+  margin-top: 1rem;
+}
+main section.view9 {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  width: 100%;
+  padding: 1rem;
+}
+main section.view9 .text {
+  width: 100%;
+  background-color: #1E1E1E;
+  padding: 2rem;
+  border-radius: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+main section.view9 .text span {
+  text-transform: uppercase;
+}
+main section.view9 .text .box {
+  display: flex;
+  gap: 2rem;
+}
+main section.view9 .text .box .icon {
+  background-color: rgba(56, 56, 57, 0.322);
+  padding: 1rem;
+  border-radius: 50%;
+}
+main section.view9 .center {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #1E1E1E;
+  border-radius: 0.7rem;
+}
+main section.view9 .center .text1 {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+main section.view9 .center .text1 span {
+  font-size: 1.5rem;
+}
+main section.view9 .center .text1 p {
+  opacity: 0.5;
+}
+main section.view9 .center .text1 button {
+  padding: 1rem 1rem;
+  background: #CEBD63;
+  border: none;
+  border-radius: 0.7rem;
+}
+
+@media (min-width: 900px) {
+  main section.view1 {
+    display: flex;
+    flex-direction: row;
+  }
+  main section.view1 .top, main section.view1 .bottom {
+    width: 50%;
+  }
+  main section.view1 .bottom {
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem;
+  }
+  main section.view1 .bottom .text {
+    gap: 1.5rem;
+  }
+  main section.view1 .bottom .text h1 {
+    font-size: 4rem;
+    line-height: 5.5rem;
+    font-weight: 400;
+  }
+  main section.view1 .bottom .text p {
+    line-height: 2rem;
+    width: 70%;
+  }
+  main section.view2 {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+  }
+  main section.view2 .top, main section.view2 .bottom {
+    display: flex;
+    justify-content: space-around;
+    gap: 3rem;
+  }
+  main section.view3 {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  main section.view3 .top, main section.view3 .bottom {
+    width: 50%;
+  }
+  main section.view3 .bottom {
+    display: flex;
+    justify-content: space-around;
+  }
+  main section.view3 .bottom .text {
+    gap: 1.5rem;
+  }
+  main section.view3 .bottom .text h1 {
+    font-size: 3rem;
+    font-weight: 400;
+  }
+  main section.view3 .bottom .text .box {
+    display: flex;
+    gap: 3rem;
+    width: 80%;
+  }
+  main section.view3 .bottom .text .box p {
+    font-size: 1.2rem;
+    line-height: 2rem;
+    font-weight: 400;
+  }
+  main section.view4 {
+    display: flex;
+    flex-direction: row;
+  }
+  main section.view4 .top, main section.view4 .bottom {
+    width: 50%;
+  }
+  main section.view4 .bottom {
+    display: flex;
+    justify-content: space-around;
+    padding: 2rem 4rem;
+  }
+  main section.view4 .bottom h1 {
+    font-size: 3rem;
+  }
+  main section.view4 .bottom .box {
+    display: flex;
+    gap: 3rem;
+    width: 80%;
+  }
+  main section.view4 .bottom .box p {
+    font-size: 1.2rem;
+    line-height: 2rem;
+    font-weight: 400;
+  }
+  main section.view6 {
+    display: flex;
+    flex-direction: row;
+  }
+  main section.view7 {
+    display: flex;
+    flex-direction: row;
+  }
+  main section.view7 .top, main section.view7 .bottom {
+    width: 50%;
+  }
+  main section.view7 .bottom {
+    padding: 3rem;
+  }
+  main section.view7 .bottom .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 8rem;
+  }
+  main section.view7 .bottom .text h1 {
+    font-size: 3rem;
+  }
+  main section.view8 {
+    width: 100%;
+  }
+  main section.view8 .text {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  main section.view8 .text h1 {
+    width: 50%;
+    font-size: 8rem;
+  }
+  main section.view9 {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+  }
+  main section.view9 .text {
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+  }
+  main section.view9 .center {
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    gap: 8rem;
+  }
+}/*# sourceMappingURL=index.css.map */
